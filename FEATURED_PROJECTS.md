@@ -21,7 +21,7 @@ This guide groups representative repositories by the engineering problems they d
 5. Autonomous Network Reliability — networking and observability
 6. Backend Engineering Portfolio — ledger and scheduler service demos
 
-## Recruiter walkthrough
+## Technical walkthrough
 
 Start with [LedgerFlow's public showcase](https://ledgerflow-showcase-olabs123.onrender.com), then inspect its [architecture](https://github.com/olabs123-hue/LedgerFlow./blob/main/docs/ARCHITECTURE.md) and tests. Review SentinelAI to see event-to-dashboard functionality; continue with Distributed Event Processing and AtlasKV for lower-level systems engineering.
 
