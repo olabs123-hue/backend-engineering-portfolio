@@ -21,4 +21,4 @@ Do **not** publish API keys, customer information, internal hostnames, payment d
 ## Separate, reproducible engineering evidence
 The repository's `benchmarks/` folder and GitHub Actions workflow document **synthetic** concurrency and recovery tests. These are not production usage, uptime, or volume statistics. See [benchmark methodology](../benchmarks/README.md).
 
-**CV wording until production evidence is provided:** “Engineered two backend services for transactional payments and durable job scheduling using Python, FastAPI and PostgreSQL; tested concurrency and failure recovery.” Do not describe deployment as independently verified until the evidence above has been reviewed.
+**Verified implementation scope:** “Engineered two backend services for transactional payments and durable job scheduling using Python, FastAPI and PostgreSQL; tested concurrency and failure recovery.” Do not describe deployment as independently verified until the evidence above has been reviewed.
